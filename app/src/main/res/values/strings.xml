@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Profil Mahasiswa</string>
+    <string name="name">Mutia Umniati Zupri</string>
+    <string name="alamat">Pogung Baru</string>
+    <string name="prodi">Teknologi Rekayasa Perangkat Lunak</string>
+    <string name="universitas">Universitas Gadjah Mada</string>
+    <string name="hobi">Watch Movie</string>
+    <string name="linkedin">https://id.linkedin.com/in/tiauzm</string>
+    <string name="quote">The only way to learn is by having the experience</string>
+</resources>
